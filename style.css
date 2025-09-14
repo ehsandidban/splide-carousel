@@ -1,0 +1,189 @@
+.splide__slide img {
+    width: auto;
+    height: auto;
+    object-fit: cover;
+    border-radius: 8px;
+    /* Optional: adds rounded corners */
+    transition: all 0.3s ease;
+    /* box-shadow: 0 2px 8px rgba(0,0,0,0.15); */
+}
+
+.splide {
+    padding: 20px;
+    /* Adds space around the carousel */
+    direction: ltr;
+}
+
+/* Focused slide effect */
+.splide__slide.is-active img {
+    transform: scale(1.1);
+    /* box-shadow: 0 4px 12px rgba(0,0,0,0.2); */
+}
+
+/* Unfocused slides */
+.splide__slide:not(.is-active) img {
+    opacity: 0.8;
+    filter: url(#blue-tint);
+    /* -webkit-filter: url(#blue-tint); */
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    background: #f5f5f5;
+}
+
+.splide {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.splide__slide {
+    padding: 10px;
+    /* Add padding around each slide */
+    margin: 0 5px;
+    /* Add margin between slides */
+}
+
+.splide__track {
+    padding: 20px 0;
+    /* Add vertical padding to track */
+}
+
+@media screen and (max-width: 1920px) {
+    .splide {
+        padding: 25px;
+    }
+}
+
+@media screen and (max-width: 1280px) {
+    .splide {
+        padding: 20px;
+    }
+}
+
+@media screen and (max-width: 1200px) {
+    .splide {
+        padding: 15px;
+    }
+
+    .splide__slide {
+        padding: 8px;
+        margin: 0 4px;
+    }
+}
+
+@media screen and (max-width: 1080px) {
+    .splide {
+        padding: 15px;
+    }
+
+    .splide__slide {
+        padding: 8px;
+        margin: 0 4px;
+    }
+}
+
+@media screen and (max-width: 960px) {
+    .splide {
+        padding: 15px;
+    }
+
+    .splide__slide {
+        padding: 8px;
+        margin: 0 4px;
+    }
+}
+
+@media screen and (max-width: 860px) {
+    .splide {
+        padding: 15px;
+    }
+
+    .splide__slide {
+        padding: 8px;
+        margin: 0 4px;
+    }
+
+}
+
+@media screen and (max-width: 768px) {
+    .splide {
+        padding: 10px;
+    }
+
+    .splide__slide {
+        padding: 5px;
+        margin: 0 3px;
+    }
+}
+
+@media screen and (max-width: 680px) {
+    .splide {
+        padding: 10px;
+    }
+
+    .splide__slide {
+        padding: 6px;
+        margin: 0 3px;
+    }
+
+}
+
+@media screen and (max-width: 601px) {
+    .splide {
+        padding: 10px;
+    }
+
+    .splide__slide {
+        padding: 6px;
+        margin: 0 3px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .splide {
+        padding: 8px;
+    }
+
+    .splide__slide {
+        padding: 5px;
+        margin: 0 2px;
+    }
+}
+
+@media screen and (max-width: 414px) {
+    .splide__track {
+        padding: 8px 0;
+    }
+}
+
+@media screen and (max-width: 360px) {
+    .splide__track {
+        padding: 5px 0;
+    }
+}
+
+/* Override Splide button styles */
+.splide__arrows .splide__arrow {
+    background: #fff;
+    opacity: 1;
+}
+
+.splide__arrows .splide__arrow:active,
+.splide__arrows .splide__arrow:focus {
+    background: #fff;
+    outline: none;
+}
+
+.splide__arrows .splide__arrow:hover {
+    background: #f8f8f8;
+}
+
+/* Remove red focus outline */
+.splide__arrow:focus-visible {
+    outline: none !important;
+}
