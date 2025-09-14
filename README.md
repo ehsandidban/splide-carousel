@@ -41,3 +41,8 @@ This version is optimized for Right-to-Left (RTL) languages and includes custom 
 
 ## 📜 License
 This project is licensed under the MIT License.
+
+---
+
+## 🚀 Demo
+[View Live Demo](https://ehsandidban.github.io/splide-carousel/)
